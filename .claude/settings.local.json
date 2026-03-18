@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node screenshot.mjs http://localhost:3000 hero)",
+      "Bash(node screenshot.mjs http://localhost:3000 full)",
+      "Bash(node screenshot.mjs http://localhost:3000 v3)",
+      "WebFetch(domain:www.adspek.fr)",
+      "Bash(node screenshot.mjs http://localhost:3000 content-v1)",
+      "Bash(node screenshot.mjs http://localhost:3000 nav-active)",
+      "Bash(node screenshot.mjs http://localhost:3000 clients-logos)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://logo.clearbit.com/ef.com\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://logo.clearbit.com/monito.com\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://logo.clearbit.com/fitness-park.fr\")",
+      "Bash(node screenshot.mjs http://localhost:3000 clients-real)",
+      "Bash(gh repo:*)",
+      "Bash(git --version)"
+    ]
+  }
+}
